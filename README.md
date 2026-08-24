@@ -62,9 +62,8 @@ MySQL
 14-Interview-Questions
 
 15-LeetCode-SQL
-# SQL Practice — Remaining Topics
 
-This archive contains folders `02` through `15` for the SQL Practice Repository.
+# SQL Practice — Remaining Topics
 
 All concept folders use the same `company_db` schema from `01-Basics`:
 - README.md
