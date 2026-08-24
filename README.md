@@ -62,6 +62,21 @@ MySQL
 14-Interview-Questions
 
 15-LeetCode-SQL
+# SQL Practice — Remaining Topics
+
+This archive contains folders `02` through `15` for the SQL Practice Repository.
+
+All concept folders use the same `company_db` schema from `01-Basics`:
+- README.md
+- create_database.sql
+- create_table.sql
+- insert_data.sql
+- topic-specific SQL query file
+
+`14-Interview-Questions` and `15-LeetCode-SQL` are organized differently because they are problem-practice sections rather than concept modules.
+
+## MySQL
+Designed for MySQL 8+ and MySQL Workbench.
 
 ## Learning Goal
 
