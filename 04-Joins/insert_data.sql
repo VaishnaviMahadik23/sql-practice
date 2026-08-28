@@ -12,9 +12,9 @@ INSERT INTO employees
 VALUES
 ('Rahul', 'Sharma', 'rahul@company.com', '9876543210', '2023-01-10', 55000.00, 2),
 ('Sneha', 'Patil', 'sneha@company.com', '9876543211', '2022-07-15', 62000.00, 1),
-('Amit', 'Joshi', 'amit@company.com', '9876543212', '2024-03-20', 48000.00, 2),
-('Priya', 'Kulkarni', 'priya@company.com', '9876543213', '2021-11-18', 70000.00, 3),
-('Rohan', 'Deshmukh', 'rohan@company.com', '9876543214', '2020-05-12', 85000.00, 4);
+('Priya', 'Joshi', 'amit@company.com', '9876543212', '2024-03-20', 48000.00, 2),
+('Shrutika', 'Ransing', 'priya@company.com', '9876543213', '2021-11-18', 70000.00, 3),
+('Vaishnavi', 'Mahadik', 'rohan@company.com', '9876543214', '2020-05-12', 85000.00, 4);
 
 INSERT INTO projects (project_name, start_date, end_date) VALUES
 ('Inventory Management System', '2025-01-01', '2025-06-30'),
