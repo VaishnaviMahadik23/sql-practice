@@ -1,0 +1,4 @@
+select(select DISTINCT salary
+from Employee
+order by salary DESC
+LIMIT 1 offset 1) as SecondHighestSalary
